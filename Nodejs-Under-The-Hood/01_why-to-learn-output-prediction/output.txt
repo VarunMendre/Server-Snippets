@@ -1,0 +1,132 @@
+1. a.js: 
+
+// My predicted output: 
+
+Longer timer added
+Shorter timer added
+Shorter Timer
+Longer timer added
+
+// Actual output :
+
+Longer timer added
+Shorter timer added
+Longer Timer
+Shorter Timer
+
+2. b.js: 
+
+// My Predicted Output: 
+
+Shorter timer added
+Longer Timer
+Shorter Timer
+
+// Actual Output: 
+
+Shorter timer added
+Shorter Timer
+Longer Timer
+
+
+3. c.js: 
+
+// My Predicted Output: 
+
+a 
+f
+c
+d
+e 
+b
+
+// Actual Output: 
+
+a
+f
+c
+e
+d
+b
+
+4. d.js: 
+ 
+
+// My Predicted Output: 
+
+a 
+c
+g
+d 
+e 
+b
+f
+
+// Actual Output: 
+
+a
+c
+g
+d
+e
+b
+f
+
+5. e.js :-
+
+// My Predicted Output: 
+
+a 
+c 
+b
+
+// Actual Output: 
+
+c
+b
+a
+
+6. f.js :- 
+
+// My Predicted Output:
+
+a 
+g 
+h 
+b  
+d 
+e 
+c 
+f
+ 
+// Actual Output: 
+
+h
+a
+g
+b
+d
+c
+e
+f
+
+7. g.js: 
+
+// Actual Output: 
+
+e
+c
+a
+d
+b
+
+8. h.js:  
+
+// Actual Output: 
+
+f
+a
+c
+b
+e
+d
